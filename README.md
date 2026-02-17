@@ -1,0 +1,3 @@
+# Penilaian SMP
+
+### Local setup
